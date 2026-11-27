@@ -8,7 +8,7 @@
 
 ## 🚀 About Me
 
-🌟 Passionate **MERN Stack Developer** with 3+ years of experience
+🌟 Passionate **MERN Stack Developer** with 4+ years of experience
 💡 Love building real-world applications and scalable systems
 🌱 Currently learning **DSA, AI & Cloud Technologies**
 ⚡ Fun fact: *Why do it manually when you can automate it?*
